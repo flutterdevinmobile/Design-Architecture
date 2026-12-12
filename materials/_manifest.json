@@ -1,0 +1,685 @@
+{
+  "P01": {
+    "code": "P01",
+    "id": 4,
+    "topic": "Course introduction workshop and project baseline",
+    "date": "2026-10-09",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-4-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-46ca86d0883e2d0f.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Blank worksheet",
+        "url": "/api/materials/document-508b1117cfd5e3e1.md",
+        "saved": "blank-worksheet.md"
+      },
+      {
+        "label": "Project baseline ZIP",
+        "url": "/api/materials/project-baseline.zip",
+        "binary": true
+      }
+    ]
+  },
+  "P02": {
+    "code": "P02",
+    "id": 12,
+    "topic": "OS introduction, kernels and process lifecycle",
+    "date": "2026-10-11",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Classroom lab guide",
+        "url": "/api/materials/document-1ac4b9982699e3a1.md",
+        "saved": "classroom-lab-guide.md"
+      },
+      {
+        "label": "Runnable lab ZIP",
+        "url": "/api/materials/p02-lab.zip",
+        "binary": true
+      },
+      {
+        "label": "Lab worksheet",
+        "url": "/api/materials/document-06de2bb2b26b843a.md",
+        "saved": "lab-worksheet.md"
+      },
+      {
+        "label": "Supplied example observations",
+        "url": "/api/materials/document-9dfecb06fc1a5a5a.md",
+        "saved": "supplied-example-observations.md"
+      },
+      {
+        "label": "Detailed student notes",
+        "url": "/api/materials/document-e9f4171092a92a71.md",
+        "saved": "detailed-student-notes.md"
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p02-print.html",
+        "saved": "printable-presentation.html"
+      },
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-12-explanation.md",
+        "saved": "student-explanation.md"
+      }
+    ]
+  },
+  "P03": {
+    "code": "P03",
+    "id": 43,
+    "topic": "Hotel booking domain and UML workshop",
+    "date": "2026-10-19",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-43-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-c8db41249435941e.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-988e60c87971f4bf.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-097befab274270cb.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p03-print.html",
+        "saved": "printable-presentation.html"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p03-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p03-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p03-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p03-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p03-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p03-reference-dart.zip",
+        "binary": true
+      }
+    ]
+  },
+  "P04": {
+    "code": "P04",
+    "id": 36,
+    "topic": "Refactor a reservation design",
+    "date": "2026-10-23",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-36-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-668419bee4982dce.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-0e73396889c8bd44.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-122c6343ff8757db.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p04-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p04-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p04-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p04-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p04-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p04-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p04-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P05": {
+    "code": "P05",
+    "id": 58,
+    "topic": "Hotel domain and context boundaries",
+    "date": "2026-10-28",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-58-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-c118ab5886dc8d04.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-cbb0a9fa8addbaaa.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-034e70aeaef4d57b.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p05-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P06": {
+    "code": "P06",
+    "id": 51,
+    "topic": "Modular-monolith architecture review",
+    "date": "2026-10-31",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-51-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-f74c69a89943c0b3.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-df5da42976252641.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-deeeac329fefa54c.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p06-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p06-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p06-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p06-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p06-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p06-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p06-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P07": {
+    "code": "P07",
+    "id": 73,
+    "topic": "Capacity and API design studio",
+    "date": "2026-11-04",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-73-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-5c1d2223cd4f6115.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-4b5c43e1db006a62.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-5961153df1a8b5ae.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p07-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p07-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p07-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p07-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p07-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p07-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p07-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P08": {
+    "code": "P08",
+    "id": 66,
+    "topic": "Cache and scale experiment",
+    "date": "2026-11-07",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-66-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-a52c3522928fed09.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-0489d8af738c098e.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-ee229559a07e52a7.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p08-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p08-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p08-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p08-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p08-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p08-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p08-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P09": {
+    "code": "P09",
+    "id": 88,
+    "topic": "Protect the last seat",
+    "date": "2026-11-11",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-88-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-7304705bf09f6bb1.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-8c20dddc9281bbaf.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-b5896430d2d564eb.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p09-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p09-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p09-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p09-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p09-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p09-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p09-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P10": {
+    "code": "P10",
+    "id": 81,
+    "topic": "Bounded async processing",
+    "date": "2026-11-14",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-81-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-5b1ca6de71852853.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-9f986f374f24e29b.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-de84ab7675106c08.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p10-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p10-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p10-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p10-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p10-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p10-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p10-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P11": {
+    "code": "P11",
+    "id": 103,
+    "topic": "Request failure and safe retry",
+    "date": "2026-11-18",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-103-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-f0bed9ff02a7526f.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-d4983aeba18e0bca.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-4333dd6ecfe2fa56.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p11-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p11-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p11-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p11-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p11-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p11-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p11-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  },
+  "P12": {
+    "code": "P12",
+    "id": 96,
+    "topic": "Read replica and read-your-writes",
+    "date": "2026-11-21",
+    "type": "Practice",
+    "files": [
+      {
+        "label": "Student explanation",
+        "url": "/api/materials/delivery-96-explanation.md",
+        "saved": "student-explanation.md"
+      },
+      {
+        "label": "Student notes",
+        "url": "/api/materials/document-f997a08821752822.md",
+        "saved": "student-notes.md"
+      },
+      {
+        "label": "Presentation notes",
+        "url": "/api/materials/document-fc23ab415091f3dd.md",
+        "saved": "presentation-notes.md"
+      },
+      {
+        "label": "Activity sheet",
+        "url": "/api/materials/document-cb4f650e901decdf.md",
+        "saved": "activity-sheet.md"
+      },
+      {
+        "label": "Runnable code · C#",
+        "url": "/api/materials/p12-reference-csharp.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Python",
+        "url": "/api/materials/p12-reference-python.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Java",
+        "url": "/api/materials/p12-reference-java.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Go",
+        "url": "/api/materials/p12-reference-go.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · JavaScript",
+        "url": "/api/materials/p12-reference-javascript.zip",
+        "binary": true
+      },
+      {
+        "label": "Runnable code · Dart",
+        "url": "/api/materials/p12-reference-dart.zip",
+        "binary": true
+      },
+      {
+        "label": "Printable presentation",
+        "url": "/api/materials/p12-print.html",
+        "saved": "printable-presentation.html"
+      }
+    ]
+  }
+}
