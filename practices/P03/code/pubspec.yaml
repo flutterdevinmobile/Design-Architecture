@@ -1,0 +1,4 @@
+name: hotel_booking
+description: P03 · Hotel booking, first version.
+environment:
+  sdk: ^3.0.0
