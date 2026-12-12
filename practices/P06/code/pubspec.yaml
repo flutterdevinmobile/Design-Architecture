@@ -1,0 +1,7 @@
+name: hotel_booking
+description: P06 · Hotel booking as a modular monolith with four modules.
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  test: ^1.25.0
