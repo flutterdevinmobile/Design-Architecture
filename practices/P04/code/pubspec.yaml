@@ -1,0 +1,7 @@
+name: hotel_booking
+description: P04 · Hotel booking after the refactoring.
+environment:
+  sdk: ^3.0.0
+
+dev_dependencies:
+  test: ^1.25.0
