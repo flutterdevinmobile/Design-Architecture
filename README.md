@@ -35,6 +35,9 @@ practices/    P01..P12/code/                  ← runnable kod (Dart; P01 baseli
 | P10 | Async | Background worker, bounded queue | [reports/P10.md](reports/P10.md) |
 | P11 | Idempotency | Idempotency key, backoff, atomic tx | [reports/P11.md](reports/P11.md) |
 | P12 | Replication | Read replica, read-your-writes, failover | [reports/P12.md](reports/P12.md) |
+| P12b | Two-phase commit | 2PC, PREPARE TRANSACTION, blocking window | [reports/P12b.md](reports/P12b.md) |
+| P12c | Outbox + Saga | Transactional outbox, relay, saga, broker | [reports/P12c.md](reports/P12c.md) |
+| P13 | Service boundaries | Call vs event, modular monolith vs microservice | [reports/P13.md](reports/P13.md) |
 
 To'liq umumiy manzara: [reports/00-overview.md](reports/00-overview.md)
 
